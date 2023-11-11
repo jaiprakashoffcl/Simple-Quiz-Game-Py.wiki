@@ -50,5 +50,3 @@ We appreciate the contributions of our community and the resources that aided in
 Find answers to frequently asked questions to assist you in using and customizing the Simple Quiz Game.
 
 **Happy Coding!**
-
-Feel free to modify and customize this template based on the specifics of your project.
